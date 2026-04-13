@@ -15,23 +15,4 @@ A vibrant, cosmic-themed memory card matching game with combos, particles, and a
 - **18 unique emoji cards** with individual glow colors
 - **Staggered card entrance**, shake animation on mismatch, fireworks on win
 
-## 🚀 Deploy on GitHub Pages
-
-1. Upload this repo to GitHub
-2. Go to **Settings → Pages → Source: main / (root)**
-3. Live at `https://yourusername.github.io/memory-game`
-
-## 🛠 Tech Stack
-
-- Pure HTML, CSS, JavaScript
-- Canvas API for particle system
-- localStorage for best score
-- Zero dependencies, single file
-
-## 📁 Structure
-
-```
-memory-game/
-├── index.html
-└── README.md
-```
+## This is my fourth project
